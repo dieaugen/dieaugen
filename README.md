@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## ✨  El gato Cryto ✨ 
+
+Repositorio en donde voy a hacer mis primeros pinitos en el mundo de la programación crypto de la mano de [ETH-KIPU](https://www.ethkipu.org/es)
+
+- 🌱 Motivado para aprender Web3.0, una internet descentralizada, donde los usuarios tienen control sobre sus datos, identidad y activos digitales. 
+
+- ⚡ “What I cannot create, I do not understand”. Richard Feynman
