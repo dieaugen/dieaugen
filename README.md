@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## ✨  El gato Cryto ✨ 
+## ✨  El gato Crypto ✨ 
 
 Repositorio en donde voy a hacer mis primeros pinitos en el mundo de la programación crypto de la mano de [ETH-KIPU](https://www.ethkipu.org/es)
 
